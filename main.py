@@ -1,9 +1,6 @@
 import os
 
-ENTRY = (
-    "Your 4-hour video export just hit 98%. Restart required: "
-    "this update moved one icon 2 pixels left."
-)
+ENTRY = "You clicked 'Save'. I heard 'Restart'. The log agrees with me."
 
 
 def check_entry(text: str) -> str:
